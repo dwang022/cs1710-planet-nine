@@ -7,7 +7,9 @@ what else could explain it, and how astronomers are searching. Every chart is bu
 and published papers. The only simulated pictures are labelled as such on the page.
 
 - **Website:** https://dwang022.github.io/cs1710-planet-nine/
-- **Screencast:** _add the video link here_
+- **Screencast (2 minutes):** [watch or download the video](https://github.com/dwang022/cs1710-planet-nine/releases/tag/final-video)
+  ([direct link to the MP4](https://github.com/dwang022/cs1710-planet-nine/releases/download/final-video/planet-nine-screencast.mp4))
+- **Process book:** [`docs/CS 1710 Final Project - Process Book.pdf`](docs/CS%201710%20Final%20Project%20-%20Process%20Book.pdf)
 
 ## Run it
 
@@ -104,7 +106,7 @@ public/                data, images and credits the site serves
 data/                  processed datasets and their documentation
 scripts/               the Python pipeline that fetches and builds the data; scripts/exploration/ holds early plots
 server/                the vote's back ends (Node locally, Google Apps Script on GitHub Pages)
-docs/                  the design sketches and exploration figures
+docs/                  the process book (PDF) and exploration figures
 prototypes/            the week-9 prototypes (a separate app)
 .github/workflows/     the GitHub Pages deploy
 ```

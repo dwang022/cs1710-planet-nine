@@ -104,7 +104,7 @@ data/            processed datasets, DATA_DICTIONARY.md (every field), README.md
 scripts/         the Python pipeline; scripts/exploration/ holds teammates' one-off plots
 server/          poll.mjs, the future page's tiny back end (its answers in server/data/, gitignored)
 papers/          README.md indexes every paper read; the PDFs are gitignored
-docs/            the sketches PDF and exploration figures
+docs/            the process book PDF and exploration figures
 prototypes/      the week-9 coordinated-view prototypes (separate app, deployed to GitHub Pages)
 ```
 
